@@ -7,6 +7,9 @@
 // custom settings, run `zed: open default settings` from the
 // command palette
 {
+  "gutter": {
+    "line_numbers": true
+  },
   "icon_theme": {
     "mode": "light",
     "light": "Zed (Default)",
@@ -55,12 +58,13 @@
   "ui_font_size": 16,
   "buffer_font_size": 16,
   "agent_ui_font_size": 22,
-  "agent_buffer_font_size": 14,  "theme": {
+  "agent_buffer_font_size": 14,
+  "theme": {
     "mode": "light",
     "light": "Remedy Bright",
     "dark": "Everforest Dark Hard (regular)"
   },
   "markdown_preview": {
     "limit_content_width": false
-}
+  }
 }

@@ -2,7 +2,7 @@
   {
     "use_key_equivalents": true,
     "bindings": {
-      "cmd-l": null,
+      "cmd-l": "agent::AddSelectionToThread",
       "cmd-r": null
     }
   },
@@ -55,7 +55,7 @@
     "context": "Editor",
     "use_key_equivalents": true,
     "bindings": {
-      "cmd-l": null,
+      "cmd-l": "agent::AddSelectionToThread",
       "cmd-r": null,
       "cmd-shift-o": "projects::OpenRecent",
       "cmd-k cmd-p": "workspace::CopyRelativePath"
@@ -134,6 +134,7 @@
       "cmd-shift-d": "multi_workspace::FocusWorkspaceSidebar",
       "cmd-e": "agent::CycleThinkingEffort",
       "cmd-m": "agent::CycleFavoriteModels",
+      "cmd-l": "agent::AddSelectionToThread",
       "cmd-.": "agent::CycleModeSelector",
       "cmd-t": "agent::NewThread"
     }
