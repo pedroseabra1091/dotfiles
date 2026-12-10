@@ -1,0 +1,25 @@
+-- Rex config — shortcuts mirror warp/keybindings.yaml.symlink
+-- Docs: https://www.superlogical.com/rex/docs/customize/keyboard-shortcuts
+-- Apply changes with `rex config reload`.
+
+-- Command palette (Rex default cmd+p is "Go to Anything…", moved to shift+cmd+p)
+rex.bind("cmd+p", "client.palette.toggle")
+rex.bind("shift+cmd+p", "pane.go_to")
+
+-- Splits (Warp: pane_group:add_right / add_down)
+rex.bind("cmd+\\", "pane.split", { direction = "right" })
+rex.bind("shift+cmd+\\", "pane.split", { direction = "down" })
+
+-- Pane focus (Warp: pane_group:navigate_left / navigate_right)
+rex.bind("shift+cmd+a", "pane.focus", { direction = "left" })
+rex.bind("shift+cmd+d", "pane.focus", { direction = "right" })
+
+-- Clear terminal (Rex default cmd+k is "Change Session…")
+rex.bind("cmd+k", "pane.send_key", { key = "ctrl+l" })
+
+-- Sessions
+rex.bind("shift+cmd+k", "session.switch")
+rex.bind("shift+cmd+r", "session.rename")
+
+-- Tabs (Rex default cmd+r is "Refresh Sessions")
+rex.bind("cmd+r", "client.tab.rename")
