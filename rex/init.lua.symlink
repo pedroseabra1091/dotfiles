@@ -23,3 +23,6 @@ rex.bind("shift+cmd+r", "session.rename")
 
 -- Tabs (Rex default cmd+r is "Refresh Sessions")
 rex.bind("cmd+r", "client.tab.rename")
+
+-- Claude Code: cmd keys never reach it, so send keys it already understands
+rex.bind("cmd+m", "pane.send_key", { key = "alt+p" })    -- open model picker
