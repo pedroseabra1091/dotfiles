@@ -10,9 +10,11 @@ rex.bind("shift+cmd+p", "pane.go_to")
 rex.bind("cmd+\\", "pane.split", { direction = "right" })
 rex.bind("shift+cmd+\\", "pane.split", { direction = "down" })
 
--- Pane focus (Warp: pane_group:navigate_left / navigate_right)
-rex.bind("shift+cmd+a", "pane.focus", { direction = "left" })
-rex.bind("shift+cmd+d", "pane.focus", { direction = "right" })
+-- Pane focus (Rex defaults: shift+cmd+left/up split the pane)
+rex.bind("shift+cmd+left", "pane.focus", { direction = "left" })
+rex.bind("shift+cmd+right", "pane.focus", { direction = "right" })
+rex.bind("shift+cmd+up", "pane.focus", { direction = "up" })
+rex.bind("shift+cmd+down", "pane.focus", { direction = "down" })
 
 -- Clear terminal (Rex default cmd+k is "Change Session…")
 rex.bind("cmd+k", "pane.send_key", { key = "ctrl+l" })
@@ -20,6 +22,7 @@ rex.bind("cmd+k", "pane.send_key", { key = "ctrl+l" })
 -- Sessions
 rex.bind("shift+cmd+k", "session.switch")
 rex.bind("shift+cmd+r", "session.rename")
+rex.bind("shift+cmd+backspace", "session.close") -- undo with shift+cmd+t
 
 -- Tabs (Rex default cmd+r is "Refresh Sessions")
 rex.bind("cmd+r", "client.tab.rename")
