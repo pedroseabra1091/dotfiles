@@ -20,7 +20,7 @@ rex.bind("shift+cmd+down", "pane.focus", { direction = "down" })
 rex.bind("cmd+k", "pane.send_key", { key = "ctrl+l" })
 
 -- Sessions
-rex.bind("shift+cmd+k", "session.switch")
+rex.bind("cmd+s", "session.switch")
 rex.bind("shift+cmd+r", "session.rename")
 rex.bind("shift+cmd+backspace", "session.close") -- undo with shift+cmd+t
 
