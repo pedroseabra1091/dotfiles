@@ -69,6 +69,9 @@ sh "$(dirname "$0")/zed/setup.sh"
 xecho_info "rex" "Set up Rex"
 sh "$(dirname "$0")/rex/setup.sh"
 
+xecho_info "opencode" "Set up OpenCode"
+sh "$(dirname "$0")/opencode/setup.sh"
+
 if [ -d ~/.config/karabiner ]; then
   xecho_info "karabiner" "Symlink karabiner.json"
   ln -s -i $(pwd)/karabiner/karabiner.json.symlink ~/.config/karabiner/karabiner.json

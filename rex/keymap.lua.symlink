@@ -27,5 +27,7 @@ rex.bind("shift+cmd+backspace", "session.close") -- undo with shift+cmd+t
 -- Tabs (Rex default cmd+r is "Refresh Sessions")
 rex.bind("cmd+r", "client.tab.rename")
 
--- Claude Code: cmd keys never reach it, so send keys it already understands
-rex.bind("cmd+m", "pane.send_key", { key = "alt+p" })    -- open model picker
+-- Claude Code / OpenCode: cmd keys never reach them, so send keys they understand
+-- (OpenCode side: opencode/cli.json.symlink)
+rex.bind("cmd+m", "pane.send_key", { key = "alt+p" })    -- open model picker (both)
+rex.bind("cmd+e", "pane.send_key", { key = "alt+v" })    -- open effort picker (OpenCode only)
